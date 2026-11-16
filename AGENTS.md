@@ -42,6 +42,8 @@ the owner for scope/technology changes, new spending, broad rewrites, or
 irreversible/external actions not already authorized. Do not re-request approval
 already given. Make a proposal concrete and reviewable before seeking a decision.
 
+Equipos de desarrollo: Luis trabaja en varios equipos propios; si dudas en cuál estás, usa la skill `pc-casa` antes de actuar. Llevar una rama de trabajo de un equipo suyo a otro por Git, sin pasar por GitHub, no es publicar y no necesita orden; subir a GitHub, desplegar o aplicar cambios de base de datos sí la necesita, como dice este archivo.
+
 Simplify in small steps tied to a feature, bug, measured bottleneck or maintenance
 obstacle. Do not expand crash reporting, diagnostics, persistence, generic
 frameworks or future-platform support without such a need. Existing safeguards
