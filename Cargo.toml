@@ -64,7 +64,7 @@ windows = { version = "=0.62.2", default-features = false, features = [
 # `#[implement]` expands to absolute `::windows_core::` paths, so the crate that
 # implements a COM interface must name windows-core directly. Same version and
 # feature set as the one `windows` already resolves; no new package.
-windows-core = { version = "=0.62.2", default-features = false, features = ["std"] }
+windows-core = { version = "=0.101.0", default-features = false, features = ["std"] }
 windows-registry = { version = "=0.6.1", default-features = false, features = ["std"] }
 winresource = { version = "=0.1.31", default-features = false }
 
